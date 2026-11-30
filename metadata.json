@@ -1,0 +1,8 @@
+{
+  "name": "Technological University of Tajikistan — Official Portal",
+  "description": "Multilingual institutional website for the Technological University of Tajikistan (TUT) featuring academic faculties, admissions portal, research, news, campus gallery, and trilingual support (TJ / RU / EN).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
